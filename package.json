@@ -1,0 +1,29 @@
+{
+  "name": "short-qa-oracle-mcp",
+  "version": "1.0.0",
+  "description": "Short-Form Video & Thumbnail Automated QA Oracle MCP Server (Safe-Zone UI Collision, Visual Readability, Caption Pacing) with x402 v2 & API-Key Hybrid Billing for Cloudflare Workers",
+  "type": "module",
+  "main": "src/worker.js",
+  "scripts": {
+    "test": "node tests/test_qa_oracle.mjs",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "keywords": [
+    "mcp",
+    "a2a",
+    "x402",
+    "cloudflare-workers",
+    "youtube-shorts",
+    "tiktok",
+    "reels",
+    "visual-qa",
+    "safe-zone",
+    "caption-qa"
+  ],
+  "author": "創音知能 (Souon Chino)",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  }
+}

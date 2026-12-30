@@ -1,0 +1,9 @@
+node_modules/
+.wrangler/
+.dev.vars
+.env
+.env.*
+*.log
+mcp-publisher*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "name": "short-qa-oracle-mcp",
+  "title": "Short QA Oracle MCP (Video, Thumbnail & Caption QA)",
+  "description": "Automated pre-publish Visual Safe-Zone, Readability & JP/EN Caption Pacing QA MCP/A2A server for YouTube Shorts, TikTok, Instagram Reels & Thumbnails with x402 v2 (Base Mainnet USDC).",
+  "type": "mcp_server",
+  "status": "production",
+  "maintainers": [
+    "toymachine325-blip"
+  ],
+  "transport": [
+    "http"
+  ],
+  "homepage": "https://short-qa-oracle-mcp.souon-lab.workers.dev",
+  "repository": "https://github.com/toymachine325-blip/short-qa-oracle-mcp",
+  "keywords": [
+    "mcp",
+    "a2a",
+    "x402",
+    "youtube-shorts",
+    "tiktok",
+    "instagram-reels",
+    "visual-qa",
+    "safe-zone",
+    "caption-qa",
+    "streamable-http"
+  ]
+}

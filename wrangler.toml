@@ -1,0 +1,12 @@
+name = "short-qa-oracle-mcp"
+main = "src/worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+SERVICE_NAME = "short-qa-oracle-mcp"
+SERVICE_VERSION = "1.0.0"
+FREE_BETA = "false"
+X402_NETWORK = "eip155:8453"
+X402_FACILITATOR_URL = "https://facilitator.payai.network"
+# Set X402_PAY_TO_ADDRESS via `wrangler secret put` or Cloudflare Dashboard (0x... Base USDC address)
+# Optional: API_KEYS (comma-separated keys) or STATS_TOKEN via Cloudflare secrets

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.toymachine325-blip/short-qa-oracle-mcp",
+  "title": "Short QA Oracle MCP (Video, Thumbnail & Caption QA)",
+  "description": "Pre-publish Visual Safe-Zone & Caption Pacing QA for Shorts, TikTok & Reels (x402 Base USDC).",
+  "version": "1.0.0",
+  "homepage": "https://short-qa-oracle-mcp.souon-lab.workers.dev",
+  "repository": {
+    "url": "https://github.com/toymachine325-blip/short-qa-oracle-mcp.git",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://short-qa-oracle-mcp.souon-lab.workers.dev/mcp"
+    }
+  ]
+}
